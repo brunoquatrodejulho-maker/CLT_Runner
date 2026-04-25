@@ -3,7 +3,21 @@
   "resourceVersion": "1.6",
   "name": "CLT_Runner",
   "resources": [
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},"order":0,},
+    {"id":{"name":"spr_coxinha_strip21","path":"sprites/spr_coxinha_strip21/spr_coxinha_strip21.yy",},"order":3,},
+    {"id":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},"order":1,},
+    {"id":{"name":"obj_historia","path":"objects/obj_historia/obj_historia.yy",},"order":0,},
+    {"id":{"name":"spr_batata_strip21","path":"sprites/spr_batata_strip21/spr_batata_strip21.yy",},"order":0,},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"order":1,},
+    {"id":{"name":"snd_pickup","path":"sounds/snd_pickup/snd_pickup.yy",},"order":1,},
+    {"id":{"name":"spr_chocolate_strip21","path":"sprites/spr_chocolate_strip21/spr_chocolate_strip21.yy",},"order":1,},
+    {"id":{"name":"spr_space","path":"sprites/spr_space/spr_space.yy",},"order":7,},
+    {"id":{"name":"spr_player_strip8","path":"sprites/spr_player_strip8/spr_player_strip8.yy",},"order":6,},
+    {"id":{"name":"spr_historia","path":"sprites/spr_historia/spr_historia.yy",},"order":8,},
+    {"id":{"name":"spr_fundo","path":"sprites/spr_fundo/spr_fundo.yy",},"order":4,},
+    {"id":{"name":"spr_clt_strip8","path":"sprites/spr_clt_strip8/spr_clt_strip8.yy",},"order":2,},
+    {"id":{"name":"snd_Newer_Wave","path":"sounds/snd_Newer_Wave/snd_Newer_Wave.yy",},"order":0,},
+    {"id":{"name":"spr_hamburg_strip21","path":"sprites/spr_hamburg_strip21/spr_hamburg_strip21.yy",},"order":5,},
+    {"id":{"name":"rm_level","path":"rooms/rm_level/rm_level.yy",},"order":0,},
   ],
   "Options": [
     {"name":"Android","path":"options/android/options_android.yy",},
@@ -23,7 +37,8 @@
     "children": [],
   },
   "RoomOrderNodes": [
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},},
+    {"roomId":{"name":"rm_level","path":"rooms/rm_level/rm_level.yy",},},
   ],
   "Folders": [
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Sprites","folderPath":"folders/Sprites.yy","order":1,},
