@@ -12,6 +12,6 @@ else
 {
 audio_play_sound(snd_pickup, 1, 0, 1, 0,
 choose(0.8, 1, 1.5, 2));
-instance_destroy(id);
+instance_destroy();
 }
 

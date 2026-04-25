@@ -3,7 +3,7 @@
 clt = false
 vspeed = 1;
 
-if (x > 180)
+if (x > room_width/2)
 {
 image_xscale = -1;
 image_yscale = -1;
