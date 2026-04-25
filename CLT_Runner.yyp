@@ -4,9 +4,11 @@
   "name": "CLT_Runner",
   "resources": [
     {"id":{"name":"spr_coxinha_strip21","path":"sprites/spr_coxinha_strip21/spr_coxinha_strip21.yy",},"order":3,},
+    {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},"order":0,},
     {"id":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},"order":1,},
     {"id":{"name":"obj_historia","path":"objects/obj_historia/obj_historia.yy",},"order":0,},
     {"id":{"name":"spr_batata_strip21","path":"sprites/spr_batata_strip21/spr_batata_strip21.yy",},"order":0,},
+    {"id":{"name":"obj_gerador","path":"objects/obj_gerador/obj_gerador.yy",},"order":2,},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"order":1,},
     {"id":{"name":"snd_pickup","path":"sounds/snd_pickup/snd_pickup.yy",},"order":1,},
     {"id":{"name":"spr_chocolate_strip21","path":"sprites/spr_chocolate_strip21/spr_chocolate_strip21.yy",},"order":1,},
@@ -37,8 +39,8 @@
     "children": [],
   },
   "RoomOrderNodes": [
-    {"roomId":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},},
     {"roomId":{"name":"rm_level","path":"rooms/rm_level/rm_level.yy",},},
+    {"roomId":{"name":"rm_historia","path":"rooms/rm_historia/rm_historia.yy",},},
   ],
   "Folders": [
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Sprites","folderPath":"folders/Sprites.yy","order":1,},
